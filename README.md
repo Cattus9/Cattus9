@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="hero-original.webp" alt="Cattus9 — Building things for the web. Projects, tools, and experiments." width="100%">
+<img src="hero-original-badges.svg" alt="Cattus9 — Building things for the web. Projects, tools, and experiments. UI/UX, Fullstack, Machine Learning." width="100%">
 
 <br><br>
 
