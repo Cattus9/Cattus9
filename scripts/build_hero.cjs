@@ -3,14 +3,14 @@
 const fs = require('fs');
 const path = require('path');
 const root = path.resolve(__dirname, '..');
-const artwork = fs.readFileSync(path.join(root, 'hero.webp')).toString('base64');
+const artwork = fs.readFileSync(path.join(root, 'hero-character.png')).toString('base64');
 const font = fs.readFileSync(path.join(root, 'fonts/geist-variable-latin.woff2')).toString('base64');
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" viewBox="0 0 2172 724" role="img" aria-labelledby="title desc">
 <title id="title">Cattus9 — Building things for the web.</title>
 <desc id="desc">Projects, tools, and experiments.</desc>
 <defs><style>@font-face{font-family:Geist;src:url(data:font/woff2;base64,${font}) format('woff2');font-style:normal;font-weight:100 900}</style>
-<linearGradient id="blend"><stop offset="0" stop-color="#070709"/><stop offset=".85" stop-color="#070709"/><stop offset="1" stop-color="#070709" stop-opacity="0"/></linearGradient></defs>
-<image width="2172" height="724" href="data:image/webp;base64,${artwork}"/>
+<linearGradient id="fade"><stop offset="0" stop-color="black"/><stop offset=".28" stop-color="white"/><stop offset=".92" stop-color="white"/><stop offset="1" stop-color="#777"/></linearGradient><mask id="character-fade" maskUnits="userSpaceOnUse" x="970" y="0" width="1202" height="724"><rect x="970" y="0" width="1202" height="724" fill="url(#fade)"/></mask><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#000" fill-opacity=".4"/></pattern></defs>
+<rect width="2172" height="724" fill="#050507"/><g mask="url(#character-fade)"><image x="970" y="-112" width="1210" height="1123" href="data:image/png;base64,${artwork}"/><rect x="970" y="0" width="1202" height="724" fill="url(#dots)"/></g>
 
 <text x="120" y="175" fill="#f2f2f2" font-family="Geist,Arial,sans-serif" font-size="34" font-weight="500" letter-spacing="4">CATTUS9</text>
 <text x="120" y="326" fill="#f2f2f2" font-family="Geist,Arial,sans-serif" font-size="105" font-weight="500" letter-spacing="-3.57">Building things</text>
