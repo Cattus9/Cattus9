@@ -12,32 +12,32 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-featured-dark.svg"><img src="heading-featured-light.svg" alt="Featured projects" width="100%"></picture>
 
-<img src="projects-empty-neutral.svg" alt="Projects in progress. Selected work will appear here." width="100%">
+<img src="projects-empty-deep.svg" alt="Projects in progress. Selected work will appear here." width="100%">
 
 <br><br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-toolbox-dark.svg"><img src="heading-toolbox-light.svg" alt="Toolbox" width="100%"></picture>
 
 <p align="left">
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/typescript-dark.svg"><img src="toolbox-neutral/typescript-light.svg" alt="TypeScript" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/next-js-dark.svg"><img src="toolbox-neutral/next-js-light.svg" alt="Next.js" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/react-dark.svg"><img src="toolbox-neutral/react-light.svg" alt="React" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/python-dark.svg"><img src="toolbox-neutral/python-light.svg" alt="Python" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/svelte-dark.svg"><img src="toolbox-neutral/svelte-light.svg" alt="Svelte" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/docker-dark.svg"><img src="toolbox-neutral/docker-light.svg" alt="Docker" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/codex-dark.svg"><img src="toolbox-neutral/codex-light.svg" alt="Codex" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/omp-dark.svg"><img src="toolbox-neutral/omp-light.svg" alt="OMP" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/9router-dark.svg"><img src="toolbox-neutral/9router-light.svg" alt="9router" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/openbot-dark.svg"><img src="toolbox-neutral/openbot-light.svg" alt="OpenBot" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/hermes-dark.svg"><img src="toolbox-neutral/hermes-light.svg" alt="Hermes" height="34"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-neutral/shadcn-ui-dark.svg"><img src="toolbox-neutral/shadcn-ui-light.svg" alt="shadcn/ui" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/typescript-dark.svg"><img src="toolbox-deep/typescript-light.svg" alt="TypeScript" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/next-js-dark.svg"><img src="toolbox-deep/next-js-light.svg" alt="Next.js" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/react-dark.svg"><img src="toolbox-deep/react-light.svg" alt="React" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/python-dark.svg"><img src="toolbox-deep/python-light.svg" alt="Python" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/svelte-dark.svg"><img src="toolbox-deep/svelte-light.svg" alt="Svelte" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/docker-dark.svg"><img src="toolbox-deep/docker-light.svg" alt="Docker" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/codex-dark.svg"><img src="toolbox-deep/codex-light.svg" alt="Codex" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/omp-dark.svg"><img src="toolbox-deep/omp-light.svg" alt="OMP" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/9router-dark.svg"><img src="toolbox-deep/9router-light.svg" alt="9router" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/openbot-dark.svg"><img src="toolbox-deep/openbot-light.svg" alt="OpenBot" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/hermes-dark.svg"><img src="toolbox-deep/hermes-light.svg" alt="Hermes" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-deep/shadcn-ui-dark.svg"><img src="toolbox-deep/shadcn-ui-light.svg" alt="shadcn/ui" height="34"></picture>
 </p>
 
 <br><br><br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-activity-dark.svg"><img src="heading-activity-light.svg" alt="Activity" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="stats-neutral-dark.svg"><img src="stats-neutral-light.svg" alt="GitHub activity statistics" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stats-deep-dark.svg"><img src="stats-deep-light.svg" alt="GitHub activity statistics" width="100%"></picture>
 
 <br><br>
 

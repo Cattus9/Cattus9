@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-labelledby="title desc">
+  <title id="title">Projects in progress</title><desc id="desc">Selected projects will appear here.</desc>
+  <defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#662641" stop-opacity=".34"/><stop offset="1" stop-color="#0d0d0f" stop-opacity="0"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="879" height="279" rx="16" fill="#0d0d0f" stroke="#4a2437"/>
+  <g fill="none" stroke="#8c325c" stroke-width=".8" opacity=".28">
+    <path d="M1 1L170 1M1 1L163 56M1 1L141 103M1 1L105 144M1 1L52 166M1 1L1 173"/>
+    <path d="M42 1Q38 11 40 14Q29 19 28 28Q19 29 15 39Q8 37 1 42M85 1Q78 22 80 27Q59 37 57 57Q37 58 29 78Q14 73 1 84M128 1Q118 33 120 40Q89 55 86 86Q56 88 43 116Q20 110 1 126M169 1Q158 43 160 53Q118 73 114 114Q74 117 57 154Q27 147 1 168"/>
+    <path d="M879 1L710 1M879 1L717 56M879 1L739 103M879 1L775 144M879 1L828 166M879 1L879 173"/>
+    <path d="M838 1Q842 11 840 14Q851 19 852 28Q861 29 865 39Q872 37 879 42M795 1Q802 22 800 27Q821 37 823 57Q843 58 851 78Q866 73 879 84M752 1Q762 33 760 40Q791 55 794 86Q824 88 837 116Q860 110 879 126"/>
+  </g>
+  <g fill="url(#fade)" stroke="#8c325c" stroke-opacity=".32" stroke-width="1">
+    <path d="M344 230V139L365 115V83L375 68L385 83V115L405 139V230M397 230V134L440 87L483 134V230M475 230V139L495 115V83L505 68L515 83V115L536 139V230"/>
+    <path d="M421 230V159Q421 143 440 130Q459 143 459 159V230M365 230V164Q365 155 375 147Q385 155 385 164V230M495 230V164Q495 155 505 147Q515 155 515 164V230"/>
+    <path d="M330 230H550M375 68V52M369 58H381M505 68V52M499 58H511"/>
+  </g>
+  <rect x="245" y="104" width="390" height="86" rx="12" fill="#0d0d0f" fill-opacity=".92"/>
+  <text x="440" y="137" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#f2e9ee">Projects in progress</text>
+  <text x="440" y="164" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#c1aeb8">Selected work will appear here.</text>
+  <path d="M405 182H427M453 182H475" stroke="#662641"/><path d="M440 178l4 4-4 4-4-4z" fill="#8c325c"/>
+</svg>
