@@ -18,7 +18,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-toolbox-dark.svg"><img src="heading-toolbox-light.svg" alt="Toolbox" width="100%"></picture>
 
-<p align="left">
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/typescript-dark.svg"><img src="toolbox-night/typescript-light.svg" alt="TypeScript" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/next-js-dark.svg"><img src="toolbox-night/next-js-light.svg" alt="Next.js" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/react-dark.svg"><img src="toolbox-night/react-light.svg" alt="React" height="34"></picture>
@@ -27,6 +27,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/docker-dark.svg"><img src="toolbox-night/docker-light.svg" alt="Docker" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/codex-dark.svg"><img src="toolbox-night/codex-light.svg" alt="Codex" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/omp-dark.svg"><img src="toolbox-night/omp-light.svg" alt="OMP" height="34"></picture>
+</p>
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/9router-dark.svg"><img src="toolbox-night/9router-light.svg" alt="9router" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/openbot-dark.svg"><img src="toolbox-night/openbot-light.svg" alt="OpenBot" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/hermes-dark.svg"><img src="toolbox-night/hermes-light.svg" alt="Hermes" height="34"></picture>
