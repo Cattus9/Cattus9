@@ -37,7 +37,7 @@ jobs:
             snake-light.svg?palette=github-light&color_snake=#252025&color_dots=#eeeeee,#ead2dd,#d09bb3,#af6a89,#8c325c
       - name: Commit updated cards
         run: |
-          git add stats-deep-dark.svg stats-deep-light.svg snake-dark.svg snake-light.svg
+          git add stats-night-dark.svg stats-night-light.svg snake-dark.svg snake-light.svg
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update profile activity'
           git push origin HEAD:main
