@@ -11,7 +11,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" v
 <defs><style>@font-face{font-family:Geist;src:url(data:font/woff2;base64,${font}) format('woff2');font-style:normal;font-weight:100 900}</style>
 <linearGradient id="blend"><stop offset="0" stop-color="#070709"/><stop offset=".85" stop-color="#070709"/><stop offset="1" stop-color="#070709" stop-opacity="0"/></linearGradient></defs>
 <image width="2172" height="724" href="data:image/webp;base64,${artwork}"/>
-<rect x="80" y="128" width="950" height="530" fill="url(#blend)"/>
+
 <text x="120" y="175" fill="#f2f2f2" font-family="Geist,Arial,sans-serif" font-size="34" font-weight="500" letter-spacing="4">CATTUS9</text>
 <text x="120" y="326" fill="#f2f2f2" font-family="Geist,Arial,sans-serif" font-size="105" font-weight="500" letter-spacing="-3.57">Building things</text>
 <text x="120" y="442" fill="#f2f2f2" font-family="Geist,Arial,sans-serif" font-size="105" font-weight="500" letter-spacing="-3.57">for the web.</text>
