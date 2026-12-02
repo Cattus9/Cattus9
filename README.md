@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="hero-geist.svg" alt="Cattus9 — Building things for the web. Projects, tools, and experiments. UI/UX, Fullstack, Machine Learning." width="100%">
+<img src="hero-haunt.svg" alt="Cattus9 — Building things for the web. Projects, tools, and experiments. UI/UX, Fullstack, Machine Learning." width="100%">
 
 <br><br>
 
