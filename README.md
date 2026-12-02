@@ -34,8 +34,4 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="snake-dark.svg"><img src="snake-light.svg" alt="Animated snake moving across the GitHub contribution calendar" width="100%"></picture>
 
-<br><br><br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="footer-dark.svg"><img src="footer-light.svg" alt="Thanks for stopping by." width="100%"></picture>
-
 </div>
