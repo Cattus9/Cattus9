@@ -25,7 +25,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 HEADERS = {"User-Agent": "profile-activity", "Accept": "application/vnd.github+json"}
 
 THEMES = {
-    "dark": {"bg": "#180910", "border": "#4a2437", "fg": "#f3eaf0", "muted": "#c4b0bb", "grid": ["#222222", "#3a1c2c", "#662641", "#8c325c", "#b45c80"], "snake": "#f3eaf0"},
+    "dark": {"bg": "#121212", "border": "#4a2437", "fg": "#f3eaf0", "muted": "#c4b0bb", "grid": ["#222222", "#3a1c2c", "#662641", "#8c325c", "#b45c80"], "snake": "#f3eaf0"},
     "light": {"bg": "#ffffff", "border": "#e3e3e3", "fg": "#0b0b0b", "muted": "#585858", "grid": ["#eeeeee", "#ead2dd", "#d09bb3", "#af6a89", "#8c325c"], "snake": "#252025"},
 }
 

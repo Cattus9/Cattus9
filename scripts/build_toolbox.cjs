@@ -4,7 +4,7 @@ const root = path.resolve(__dirname, '..');
 const labels = ['TypeScript','Next.js','React','Python','Svelte','Docker','Codex','OMP','9router','OpenBot','Hermes','shadcn/ui'];
 const dest = path.join(root, 'toolbox');
 fs.mkdirSync(dest, { recursive: true });
-for (const [theme, text, border, background] of [['dark','#e1d2da','#662641','#1a0e16'], ['light','#52243a','#b88c9f','#f7eef2']]) {
+for (const [theme, text, border, background] of [['dark','#e1d2da','#662641','#181818'], ['light','#52243a','#b88c9f','#f7eef2']]) {
   for (const label of labels) {
     const width = Math.round(label.length * 8.4 + 32);
     const safe = label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/,'');
