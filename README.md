@@ -18,7 +18,20 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-toolbox-dark.svg"><img src="heading-toolbox-light.svg" alt="Toolbox" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-dark.svg"><img src="toolbox-light.svg" alt="TypeScript, Next.js, React, Python, Svelte, Docker, Codex, OMP, 9router, OpenBot, Hermes, shadcn/ui" width="100%"></picture>
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/typescript-dark.svg"><img src="toolbox/typescript-light.svg" alt="TypeScript" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/next-js-dark.svg"><img src="toolbox/next-js-light.svg" alt="Next.js" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/react-dark.svg"><img src="toolbox/react-light.svg" alt="React" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/python-dark.svg"><img src="toolbox/python-light.svg" alt="Python" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/svelte-dark.svg"><img src="toolbox/svelte-light.svg" alt="Svelte" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/docker-dark.svg"><img src="toolbox/docker-light.svg" alt="Docker" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/codex-dark.svg"><img src="toolbox/codex-light.svg" alt="Codex" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/omp-dark.svg"><img src="toolbox/omp-light.svg" alt="OMP" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/9router-dark.svg"><img src="toolbox/9router-light.svg" alt="9router" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/openbot-dark.svg"><img src="toolbox/openbot-light.svg" alt="OpenBot" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/hermes-dark.svg"><img src="toolbox/hermes-light.svg" alt="Hermes" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox/shadcn-ui-dark.svg"><img src="toolbox/shadcn-ui-light.svg" alt="shadcn/ui" height="34"></picture>
+</p>
 
 <br><br><br>
 

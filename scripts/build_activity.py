@@ -25,8 +25,8 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 HEADERS = {"User-Agent": "profile-activity", "Accept": "application/vnd.github+json"}
 
 THEMES = {
-    "dark": {"bg": "#121212", "border": "#2b2b2b", "fg": "#f2f2f2", "muted": "#b4b4b4", "grid": ["#222222", "#4a4045", "#78505f", "#a75e78", "#d6849b"], "snake": "#f2f2f2"},
-    "light": {"bg": "#ffffff", "border": "#e3e3e3", "fg": "#0b0b0b", "muted": "#585858", "grid": ["#eeeeee", "#e5d3d9", "#cea1b2", "#b96d88", "#92435f"], "snake": "#252025"},
+    "dark": {"bg": "#180910", "border": "#4a2437", "fg": "#f3eaf0", "muted": "#c4b0bb", "grid": ["#222222", "#3a1c2c", "#662641", "#8c325c", "#b45c80"], "snake": "#f3eaf0"},
+    "light": {"bg": "#ffffff", "border": "#e3e3e3", "fg": "#0b0b0b", "muted": "#585858", "grid": ["#eeeeee", "#ead2dd", "#d09bb3", "#af6a89", "#8c325c"], "snake": "#252025"},
 }
 
 
@@ -132,7 +132,7 @@ def stats_svg(theme: dict, values: tuple[int, int, int, int], css: str, language
     other = total - sum(value for _, value in top)
     if other:
         top.append(("Other", other))
-    colors = ['#c989a3', '#a16b81', '#795666', '#987e89', '#5a5158']
+    colors = ['#8c325c', '#773053', '#662641', '#573046', '#45303c']
     language_parts = [f'<path d="M22 120h836" stroke="{theme["border"]}"/>', f'<text x="44" y="151" font-size="13" fill="{theme["muted"]}">Languages</text>']
     x = 44.0
     for index, (language, value) in enumerate(top):
