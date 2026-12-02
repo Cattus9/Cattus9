@@ -24,5 +24,5 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="2172" height="724" v
 <text x="450" y="612">Machine Learning</text>
 </g>
 </svg>`;
-fs.writeFileSync(path.join(root, 'hero-haunt.svg'), svg);
-console.log('Built hero-haunt.svg');
+fs.writeFileSync(path.join(root, 'hero-haunt-dark.svg'), svg);
+console.log('Built hero-haunt-dark.svg');
