@@ -8,7 +8,7 @@
 &nbsp;
 <a href="https://vipekit.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="button-vipekit-dark.svg"><img src="button-vipekit-light.svg" alt="Visit Vipekit"></picture></a>
 
-<br><br><br>
+<br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-featured-dark.svg"><img src="heading-featured-light.svg" alt="Featured projects" width="100%"></picture>
 
@@ -22,7 +22,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-toolbox-dark.svg"><img src="heading-toolbox-light.svg" alt="Toolbox" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-dark.svg"><img src="toolbox-light.svg" alt="TypeScript, JavaScript, Next.js, React" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-dark.svg"><img src="toolbox-light.svg" alt="TypeScript, JavaScript, Next.js, React, Python, Svelte, Docker, Codex, OMP, 9router, OpenBot, Hermes, shadcn/ui" width="100%"></picture>
 
 <br><br><br>
 

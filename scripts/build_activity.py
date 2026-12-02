@@ -11,6 +11,7 @@ import html
 import json
 import os
 import re
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -91,7 +92,7 @@ def calendar() -> tuple[int, list[tuple[str, int]]]:
     return int(match.group().replace(",", "")), parser.days
 
 
-def public_counts() -> tuple[int, int, int]:
+def public_counts() -> tuple[int, int, int, dict[str, int]]:
     user = json_request(f"https://api.github.com/users/{urllib.parse.quote(OWNER)}")
     page = 1
     repositories = []
@@ -101,7 +102,11 @@ def public_counts() -> tuple[int, int, int]:
         if len(batch) < 100:
             break
         page += 1
-    return sum(repo["stargazers_count"] for repo in repositories), user["followers"], len(repositories)
+    languages: dict[str, int] = {}
+    for repo in repositories:
+        for language, count in json_request(repo["languages_url"]).items():
+            languages[language] = languages.get(language, 0) + count
+    return sum(repo["stargazers_count"] for repo in repositories), user["followers"], len(repositories), languages
 
 
 def font_css() -> str:
@@ -112,7 +117,7 @@ def font_css() -> str:
     return "".join(rules)
 
 
-def stats_svg(theme: dict, values: tuple[int, int, int, int], css: str) -> str:
+def stats_svg(theme: dict, values: tuple[int, int, int, int], css: str, languages: dict[str, int]) -> str:
     labels = ("Contributions", "Stars", "Followers", "Projects")
     columns = []
     for index, (label, value) in enumerate(zip(labels, values)):
@@ -121,7 +126,24 @@ def stats_svg(theme: dict, values: tuple[int, int, int, int], css: str) -> str:
         columns.append(f'<text x="{x}" y="92" font-size="13" fill="{theme["muted"]}">{label}</text>')
         if index:
             columns.append(f'<path d="M{x-22} 26v76" stroke="{theme["border"]}"/>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="128" viewBox="0 0 880 128" role="img" aria-label="GitHub statistics: {values[0]} contributions in the last year, {values[1]} stars, {values[2]} followers, {values[3]} public projects"><style>{css} text{{font-family:ProfileGeist,Arial,sans-serif}}</style><rect x=".5" y=".5" width="879" height="127" rx="16" fill="{theme['bg']}" stroke="{theme['border']}"/>{''.join(columns)}</svg>'''
+    ordered = sorted(languages.items(), key=lambda item: item[1], reverse=True)
+    total = sum(languages.values())
+    top = ordered[:4]
+    other = total - sum(value for _, value in top)
+    if other:
+        top.append(("Other", other))
+    colors = ['#c989a3', '#a16b81', '#795666', '#987e89', '#5a5158']
+    language_parts = [f'<path d="M22 120h836" stroke="{theme["border"]}"/>', f'<text x="44" y="151" font-size="13" fill="{theme["muted"]}">Languages</text>']
+    x = 44.0
+    for index, (language, value) in enumerate(top):
+        width = value / total * 792 if total else 0
+        language_parts.append(f'<rect x="{x:.2f}" y="165" width="{width:.2f}" height="6" fill="{colors[index]}"/>')
+        x += width
+    for index, (language, value) in enumerate(top):
+        x = 44 + index * 160
+        label = html.escape(language)
+        language_parts.append(f'<circle cx="{x + 4}" cy="202" r="4" fill="{colors[index]}"/><text x="{x + 14}" y="207" font-size="12" fill="{theme["muted"]}">{label} {value / total * 100:.1f}%</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="235" viewBox="0 0 880 235" role="img" aria-label="GitHub statistics and programming languages"><style>{css} text{{font-family:ProfileGeist,Arial,sans-serif}}</style><rect x=".5" y=".5" width="879" height="234" rx="16" fill="{theme['bg']}" stroke="{theme['border']}"/>{''.join(columns)}{''.join(language_parts)}</svg>'''
 
 
 def snake_svg(theme: dict, days: list[tuple[str, int]]) -> str:
@@ -152,11 +174,12 @@ def snake_svg(theme: dict, days: list[tuple[str, int]]) -> str:
 
 def main() -> None:
     total, days = calendar()
-    stars, followers, repos = public_counts()
+    stars, followers, repos, languages = public_counts()
     css = font_css()
     for name, theme in THEMES.items():
-        (ROOT / f"stats-{name}.svg").write_text(stats_svg(theme, (total, stars, followers, repos), css), encoding="utf-8")
-        (ROOT / f"snake-{name}.svg").write_text(snake_svg(theme, days), encoding="utf-8")
+        (ROOT / f"stats-{name}.svg").write_text(stats_svg(theme, (total, stars, followers, repos), css, languages), encoding="utf-8")
+        if '--stats-only' not in sys.argv:
+            (ROOT / f"snake-{name}.svg").write_text(snake_svg(theme, days), encoding="utf-8")
     print(f"Built public activity cards for {OWNER}: {total} contributions, {stars} stars, {followers} followers, {repos} projects.")
 
 
