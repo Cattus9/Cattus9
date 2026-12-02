@@ -177,7 +177,7 @@ def main() -> None:
     stars, followers, repos, languages = public_counts()
     css = font_css()
     for name, theme in THEMES.items():
-        (ROOT / f"stats-{name}.svg").write_text(stats_svg(theme, (total, stars, followers, repos), css, languages), encoding="utf-8")
+        (ROOT / f"stats-neutral-{name}.svg").write_text(stats_svg(theme, (total, stars, followers, repos), css, languages), encoding="utf-8")
         if '--stats-only' not in sys.argv:
             (ROOT / f"snake-{name}.svg").write_text(snake_svg(theme, days), encoding="utf-8")
     print(f"Built public activity cards for {OWNER}: {total} contributions, {stars} stars, {followers} followers, {repos} projects.")
