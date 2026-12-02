@@ -12,11 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="heading-featured-dark.svg"><img src="heading-featured-light.svg" alt="Featured projects" width="100%"></picture>
 
-<a href="https://github.com/Cattus9/my-toolkit"><img src="my-toolkit.svg" alt="my-toolkit — A collection of developer tools and links." width="49%"></a>
-<a href="https://github.com/Cattus9/warbek-pos"><img src="warbek-pos.svg" alt="warbek-pos — A point-of-sale web project." width="49%"></a>
-
-<a href="https://github.com/Cattus9/funtrade-dev"><img src="funtrade-dev.svg" alt="funtrade-dev — A fantasy trading game experiment." width="49%"></a>
-<a href="https://github.com/Cattus9/vipekit-ext"><img src="vipekit-ext.svg" alt="vipekit-ext — A collection of links and web experiments." width="49%"></a>
+<img src="projects-empty.svg" alt="Projects in progress. Selected work will appear here." width="100%">
 
 <br><br>
 
