@@ -35,6 +35,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/shadcn-ui-dark.svg"><img src="toolbox-night/shadcn-ui-light.svg" alt="shadcn/ui" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/gsap-dark.svg"><img src="toolbox-night/gsap-light.svg" alt="GSAP" height="34"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/motion-dark.svg"><img src="toolbox-night/motion-light.svg" alt="Motion" height="34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="toolbox-night/obsidian-dark.svg"><img src="toolbox-night/obsidian-light.svg" alt="Obsidian" height="34"></picture>
 </p>
 
 <br><br><br>
