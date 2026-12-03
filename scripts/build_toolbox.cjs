@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const root = path.resolve(__dirname, '..');
-const labels = ['TypeScript','Next.js','React','Python','Svelte','Docker','Codex','OMP','9router','OpenBot','Hermes','shadcn/ui'];
+const labels = ['TypeScript','Next.js','React','Python','Svelte','Docker','Codex','OMP','9router','OpenBot','Hermes','shadcn/ui','GSAP','Motion'];
 const dest = path.join(root, 'toolbox-night');
 fs.mkdirSync(dest, { recursive: true });
 for (const [theme, text, border, background] of [['dark','#e1d2da','#472035','#090909'], ['light','#52243a','#b88c9f','#f7eef2']]) {
